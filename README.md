@@ -79,7 +79,7 @@ A C++ vector database implementing **3 similarity-search algorithms** (HNSW, KD-
 
 `C++17` `HNSW` `KD-Tree` `REST APIs` `Ollama` `RAG` `Vector Embeddings`
 
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/gitXharshit/VectorDB)
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/gitXharshit?tab=repositories)
 
 </td>
 </tr>
@@ -93,19 +93,12 @@ A multithreaded C++17 DPI engine for **PCAP traffic analysis** with concurrent p
 
 `C++17` `Multithreading` `TCP/IP` `TLS` `PCAP Parsing` `Concurrency`
 
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/gitXharshit/DPI-Engine)
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/gitXharshit?tab=repositories)
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-<a href="https://github.com/gitXharshit/InterviewAI"><img src="https://github-readme-stats.shion.dev/api/pin/?username=gitXharshit&repo=InterviewAI&theme=tokyonight&hide_border=true" width="32%"/></a>
-<a href="https://github.com/gitXharshit/VectorDB"><img src="https://github-readme-stats.shion.dev/api/pin/?username=gitXharshit&repo=VectorDB&theme=tokyonight&hide_border=true" width="32%"/></a>
-<a href="https://github.com/gitXharshit/DPI-Engine"><img src="https://github-readme-stats.shion.dev/api/pin/?username=gitXharshit&repo=DPI-Engine&theme=tokyonight&hide_border=true" width="32%"/></a>
-
-</div>
 
 <br/>
 
