@@ -20,7 +20,9 @@
 <a href="mailto:workyharshit@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://x.com/harshit_yadav03"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://instagram.com/yharshit.03"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://codolio.com/harshit03"><img src="https://img.shields.io/badge/Codolio-FF6B35?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codolio"/></a>
+<a href="https://leetcode.com/u/yharshit03/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://codeforces.com/profile/voidXharshit"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+<a href="https://codolio.com/profile/harshit_03"><img src="https://img.shields.io/badge/Codolio-FF6B35?style=for-the-badge&logoColor=white" alt="Codolio"/></a>
 
 </div>
 
@@ -65,7 +67,7 @@ Production-ready full-stack platform with **10+ REST APIs** covering interview g
 `React.js` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Firebase` `Razorpay` `OpenRouter API` `jsPDF`
 
 [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/gitXharshit/InterviewAI)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://github.com/gitXharshit/InterviewAI)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://interiewai-client.onrender.com/)
 
 </td>
 <td width="50%" valign="top">
@@ -162,12 +164,12 @@ A multithreaded C++17 DPI engine for **PCAP traffic analysis** with concurrent p
 <div align="center">
 
 <img src="https://img.shields.io/badge/Problems_Solved-500%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="500+ problems"/>
-<img src="https://img.shields.io/badge/LeetCode-Active-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-<img src="https://img.shields.io/badge/Codeforces-Active-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+<a href="https://leetcode.com/u/yharshit03/"><img src="https://img.shields.io/badge/LeetCode-yharshit03-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://codeforces.com/profile/voidXharshit"><img src="https://img.shields.io/badge/Codeforces-voidXharshit-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
 
 </div>
 
-Strong command of **arrays, linked lists, stacks, queues, trees, and graphs**, with regular competitive programming practice. Full activity on my [**Codolio profile**](https://codolio.com/harshit03).
+Strong command of **arrays, linked lists, stacks, queues, trees, and graphs**, with regular competitive programming practice. Find my full activity on [**LeetCode**](https://leetcode.com/u/yharshit03/), [**Codeforces**](https://codeforces.com/profile/voidXharshit) and [**Codolio**](https://codolio.com/profile/harshit_03).
 
 <br/>
 
