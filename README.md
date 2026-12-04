@@ -5,7 +5,7 @@
 <h3>Software Developer • Full-Stack & AI-Powered Applications</h3>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-stack+web+%26+AI-powered+applications;MERN+Stack+%7C+C%2B%2B+%7C+DSA;500%2B+problems+solved+on+LeetCode+%26+Codeforces;System+design+%26+scalable+backend+development" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-stack+web+%26+AI-powered+applications;MERN+Stack+%7C+C%2B%2B+%7C+DSA;" alt="Typing SVG" />
 </a>
 
 <br/><br/>
