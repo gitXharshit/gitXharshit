@@ -142,15 +142,6 @@ A multithreaded C++17 DPI engine for **PCAP traffic analysis** with concurrent p
 
 <br/>
 
-### 🐍 Contribution Snake
-
-<!-- Requires the snake.yml GitHub Action (see setup notes). Delete this block if you skip it. -->
-<img src="https://raw.githubusercontent.com/gitXharshit/gitXharshit/output/snake.svg" alt="Contribution snake" width="100%"/>
-
-</div>
-
-<br/>
-
 <!-- ═══════════════════ DSA / CP ═══════════════════ -->
 ## 🧠 Problem Solving
 
