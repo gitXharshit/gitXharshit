@@ -1,13 +1,14 @@
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Harshit%20Yadav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%26%20AI%20Applications&descAlignY=58&descSize=20" width="100%" alt="header"/>
+<h1>Hi, I'm Harshit Yadav 👋</h1>
+<h3>Software Developer • Full-Stack & AI-Powered Applications</h3>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-stack+web+%26+AI-powered+applications;MERN+Stack+%7C+C%2B%2B+%7C+DSA;500%2B+problems+solved+on+LeetCode+%26+Codeforces;System+design+%26+scalable+backend+development" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=gitXharshit&label=Profile%20Views&color=0e75b6&style=flat-square" alt="profile views"/>
 <img src="https://img.shields.io/github/followers/gitXharshit?label=Followers&style=flat-square&logo=github&color=2c5364" alt="followers"/>
@@ -138,17 +139,18 @@ A multithreaded C++17 DPI engine for **PCAP traffic analysis** with concurrent p
 
 <img src="https://streak-stats.demolab.com/?user=gitXharshit&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<br/>
+<br/><br/>
 
 ### 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gitXharshit&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution graph" width="100%"/>
+<img src="https://ghchart.rshah.org/2c5364/gitXharshit" alt="Contribution graph" width="100%"/>
 
 <br/>
 
-### 🏆 Trophies
+### 🐍 Contribution Snake
 
-<img src="https://github-profile-trophy.vercel.app/?username=gitXharshit&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies"/>
+<!-- Requires the snake.yml GitHub Action (see setup notes). Delete this block if you skip it. -->
+<img src="https://raw.githubusercontent.com/gitXharshit/gitXharshit/output/snake.svg" alt="Contribution snake" width="100%"/>
 
 </div>
 
@@ -181,7 +183,5 @@ Strong command of **arrays, linked lists, stacks, queues, trees, and graphs**, w
 <div align="center">
 
 <i>"Code. Run. Repeat. ⚽"</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
